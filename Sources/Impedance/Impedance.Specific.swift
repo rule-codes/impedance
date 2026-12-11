@@ -1,5 +1,4 @@
 extension Impedance {
-    /// Specific acoustic impedance: pressure per velocity, stored in pascal seconds per metre.
     public enum Specific {}
 }
 
@@ -8,6 +7,5 @@ extension Impedance.Specific: Quantity.Kind {
 }
 
 extension Impedance.Specific {
-    /// An amount of this kind, its scalar in pascal seconds per metre.
     public typealias Value<Scalar> = Tagged<Impedance.Specific, Scalar>
 }

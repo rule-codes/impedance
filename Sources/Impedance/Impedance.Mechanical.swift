@@ -1,5 +1,4 @@
 extension Impedance {
-    /// Mechanical impedance: force per velocity, stored in newton seconds per metre.
     public enum Mechanical {}
 }
 
@@ -8,6 +7,5 @@ extension Impedance.Mechanical: Quantity.Kind {
 }
 
 extension Impedance.Mechanical {
-    /// An amount of this kind, its scalar in newton seconds per metre.
     public typealias Value<Scalar> = Tagged<Impedance.Mechanical, Scalar>
 }
